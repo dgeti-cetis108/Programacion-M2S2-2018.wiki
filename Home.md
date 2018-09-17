@@ -1,4 +1,4 @@
-![UEMSTIS](./images/uemstis.png)
+![UEMSTIS CETIS108](./images/uemstis-cetis108-710x100.jpg)
 
 # `Programación`
 
